@@ -1,0 +1,13 @@
+# Editor / OS noise
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Output artifacts that scripts generate (locally-tested noise)
+*-out.txt
+*.csr
+*.cer
+*.pfx
+*.pem
+*.key
